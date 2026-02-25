@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claryssa Creative</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0f1a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* CURSOR GLOW */
+.cursor{
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:radial-gradient(circle, rgba(56,189,248,0.25) 0%, transparent 60%);
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    z-index:0;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(20px);
+    background:rgba(11,15,26,0.6);
+    z-index:1000;
+}
+
+header h2{
+    font-weight:800;
+    background:linear-gradient(90deg,#38bdf8,#6366f1);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+nav a{
+    margin-left:30px;
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 10%;
+    background:linear-gradient(-45deg,#0b0f1a,#111827,#1e293b,#0f172a);
+    background-size:400% 400%;
+    animation:gradientBG 15s ease infinite;
+}
+
+.hero h1{
+    font-size:65px;
+    font-weight:800;
+}
+
+.typing{
+    color:#38bdf8;
+    border-right:3px solid #38bdf8;
+    padding-right:5px;
+}
+
+.hero p{
+    margin:20px 0;
+    color:#cbd5e1;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:linear-gradient(90deg,#38bdf8,#6366f1);
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:600;
+    color:white;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 30px rgba(56,189,248,.6);
+}
+
+/* SECTION */
+section{
+    padding:120px 10%;
+    position:relative;
+    z-index:1;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:70px;
+    background:linear-gradient(90deg,#38bdf8,#6366f1);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+}
+
+.card{
+    background:rgba(30,41,59,0.6);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:25px;
+    transition:.5s;
+}
+
+.card:hover{
+    transform:translateY(-20px);
+    box-shadow:0 30px 60px rgba(0,0,0,0.5);
+}
+
+/* PORTFOLIO GRID */
+.portfolio{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.portfolio img{
+    width:100%;
+    border-radius:20px;
+    transition:.5s;
+}
+
+.portfolio img:hover{
+    transform:scale(1.08);
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111827;
+    color:#94a3b8;
+}
+
+/* ANIMATIONS */
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<header>
+<h2>Claryssa Bless Desthree Samosir - XII A - 02</h2>
+<nav>
+<a href="#about">Profil Saya</a>
+<a href="#services">Hobi Saya</a>
+<a href="#portfolio">Galeri Saya</a>
+<a href="#contact">Kontak Saya</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Selamat Datang <span class="typing"></span></h1>
+<p>Editing Video dan Photo</p>
+<br>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">Tentang Saya</h2>
+<p style="text-align:center;max-width:700px;margin:auto;color:#cbd5e1;">
+<img src="claryssa.JPG" alt="Foto Profil" class="profile">
+Hai! Saya claryssa, saya adalah remaja berumur 17 tahun. Saya adalah seseorang yang menemukan kebahagiaan dalam proses mengedit. Bagi saya, editing bukan sekadar memotong video atau menambahkan efek, tetapi tentang menciptakan cerita, membangun emosi, dan menyampaikan pesan melalui visual.
+Hobi ini bukan hanya sekadar kegiatan di waktu luang, tetapi sudah menjadi bagian dari perjalanan pengembangan diri saya.Untuk mengembangkan kemampuan, saya mengikuti webinar dan pelatihan di bidang editing. Dari kegiatan tersebut, saya mendapatkan banyak ilmu baru serta sertifikat sebagai bukti pengembangan diri saya. Hal ini membuat saya semakin yakin untuk terus belajar dan berkembang.
+
+</p>
+</section>
+
+<section id="services">
+<h2 class="section-title">Hobi Saya</h2>
+<style>.profile{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-top:30px;
+    border:3px solid #00f0ff;
+    box-shadow:0 0 30px #00f0ff,
+               0 0 60px #00f0ff;
+    transition:0.4s;
+}
+.profile:hover{
+    transform:scale(1.2);
+}</style>
+<img src="c.jpeg" class="foto">
+<img src="l.jpeg" class="foto">
+<img src="p.jpeg" class="foto">
+<img src="q.jpeg" class="foto">
+<img src="o.jpeg" class="foto">
+<img src="h.jpg" class="foto">
+<style>.foto{
+    width:190px;
+    height:180px;
+    border-radius:75%;
+    object-fit:cover;
+    margin-top:30px;
+    border:3px solid #00f0ff;
+}</style>
+<div class="services">
+<div class="card">
+<h3>Sejarah</h3>
+<p>Saya mulai tertarik dengan editing foto dan video karena sering melihat konten kreatif di media sosial. Awalnya saya hanya mencoba-coba mengedit foto sendiri menggunakan aplikasi di HP. Dari sekadar mengatur pencahayaan dan warna, saya mulai belajar memotong video, menambahkan musik, dan membuat transisi sederhana.Semakin sering berlatih, saya semakin menikmati prosesnya karena bisa mengekspresikan kreativitas dan membuat hasil yang lebih menarik dari versi aslinya. Sejak saat itu, editing foto dan video menjadi hobi yang terus saya kembangkan hingga sekarang.</p>
+</div>
+<div class="card">
+<h3>Manfaat</h3>
+<p> 1. Meningkatkan kreativitas</p>
+<p> 2. Melatih kesabaran dan ketelitian</p> 
+<p> 3. Menambah keterampilan digital</p>    
+<p> 4. Meningkatkan rasa percaya diri</p>
+<p>5. Berpeluang menghasilkan uang</p>     
+</div>
+<div class="card">
+<h3>Cara Memulai</h3>
+<p>Saya memulai hobi ini dengan mencoba mengedit foto dan video menggunakan aplikasi di HP. Awalnya saya hanya belajar fitur dasar seperti mengatur pencahayaan, warna, dan memotong video. Saya belajar secara otodidak melalui tutorial di media sosial dan sering berlatih menggunakan foto serta video sendiri. Seiring waktu, saya semakin tertarik untuk mencoba efek, transisi, dan teknik color grading agar hasilnya lebih menarik. Dari latihan yang konsisten, kemampuan saya pun semakin berkembang dan hobi ini menjadi kegiatan yang saya tekuni hingga sekarang.</p>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2 class="section-title">Galeri Saya</h2>
+<div class="portfolio">
+<img src="Blue & Beige Bold Illustrative Hiring Video Editor Instagram Post.png">
+<img src="Bukumatematika.png">
+<img src="Happy new year.png">
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Kontak Saya</h2>
+<div style="text-align:center;">
+<p>Instagram: @Cplacee</p>
+<p>WhatsApp: 085706270653</p>
+<br>
+<a href="#" class="btn">Start Project</a>
+</div>
+</section>
+
+<section id="comments">
+    <h2 class="section-title">Komentar</h2>
+
+    <div class="comment-container">
+        <form id="commentForm">
+            <input type="text" id="name" placeholder="Nama Anda" required>
+            <textarea id="message" placeholder="Tulis komentar..." required></textarea>
+            <button type="submit">Kirim Komentar</button>
+        </form>
+
+        <div id="commentList"></div>
+    </div>
+</section>
+<style>/* COMMENT SECTION */
+.comment-container{
+    max-width:700px;
+    margin:auto;
+}
+
+#commentForm{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+#commentForm input,
+#commentForm textarea{
+    padding:12px;
+    border-radius:10px;
+    border:none;
+    background:#1e293b;
+    color:white;
+}
+
+#commentForm button{
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:#00f0ff;
+    color:black;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#commentForm button:hover{
+    background:white;
+}
+
+.comment{
+    background:rgba(255,255,255,0.05);
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:15px;
+    animation:fadeIn 0.5s ease;
+}
+
+.comment h4{
+    margin-bottom:5px;
+    color:#00f0ff;
+    font-size:14px;
+}
+
+.comment p{
+    font-size:14px;
+    color:#ccc;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}</style>
+
+<footer>
+© 2026 Claryssa Creative Editor | All Rights Reserved
+</footer>
+
+<script>
+/* Typing Effect */
+const words = ["Di Website Saya"];
+let i=0;
+let j=0;
+let currentWord="";
+let isDeleting=false;
+const typing=document.querySelector(".typing");
+
+function type(){
+currentWord=words[i];
+if(isDeleting){
+typing.textContent=currentWord.substring(0,j--);
+if(j<0){isDeleting=false;i=(i+1)%words.length;}
+}else{
+typing.textContent=currentWord.substring(0,j++);
+if(j>currentWord.length+5){isDeleting=true;}
+}
+setTimeout(type,100);
+}
+type();
+
+/* Cursor Glow */
+document.addEventListener("mousemove",e=>{
+document.querySelector(".cursor").style.left=e.clientX+"px";
+document.querySelector(".cursor").style.top=e.clientY+"px";
+});
+</script>
+
+</body>
+</html>
